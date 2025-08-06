@@ -1,0 +1,140 @@
+Goat.newVersionDetected=🛠️ You are using version %1, latest is %2. 🔄 Update by running: %3
+Goat.autoRestart1=⏳ Bot will auto restart in %1
+Goat.autoRestart2=🕒 Bot will auto restart by cron job: %1
+Goat.googleApiTokenExpired=🔐 Google API refresh token expired. 🔗 Get new one: https://developers.google.com/oauthplayground/
+
+login.currentlyLogged=🔓 Logging in...
+login.notFoundDirAccount=📂 File not found: %1
+login.loginToken=🔑 Logging in with access token
+login.loginCookieString=🍪 Logging in with cookie string
+login.loginCookieNetscape=🍪 Logging in with Netscape cookie
+login.loginCookieArray=🍪 Logging in with cookie array
+login.loginPassword=🔒 Logging in with email & password...
+login.accountError=❌ Invalid credentials. 🔑 Token: %1 🍪 Cookie string: %2 🍪 Cookie array: [ { name: %3, value: %4 }, { name: %5, value: %6 } ] ➡️ Enter in: %7
+login.cannotFindAccount=🔍 Facebook account not found. Choose login method:
+login.chooseAccount=📧 Login with Email & Password
+login.chooseToken=🔑 Login with Token
+login.chooseCookieString=🍪 Login with Cookie String
+login.chooseCookieArray=🍪 Login with Cookie Array
+login.loginWith=✅ You chose: %1
+login.inputEmail=📨 Enter your Facebook email or phone:
+login.inputPassword=🔑 Enter password:
+login.input2FA=🔐 Enter 2FA code (if enabled):
+login.inputToken=🔑 Enter full permission token (starts with EAAAA):
+login.inputCookieString=🍪 Paste your cookie string:
+login.inputCookieArray=🍪 Paste your cookie array:
+login.refreshCookie=♻️ Refreshing cookie...
+login.refreshCookieError=❌ Failed to refresh cookie
+login.refreshCookieSuccess=✅ Cookie refreshed. Restart bot to apply.
+login.refreshCookieWarning=⚠️ Auto-refresh on, but email/password missing in config.json
+login.tokenError=🔑 Invalid/expired token. ➡️ Format: %1 📁 File: %2
+login.cookieError=🍪 Invalid/expired cookie
+login.loginPasswordError=❌ Email & password login failed from config.json
+login.loginSuccess=✅ Login successful!
+login.loginError=❌ Login failed!
+login.openDashboardSuccess=📊 Dashboard opened successfully!
+login.openDashboardError=❌ Failed to open dashboard
+login.changeGbanData=⛔ GBan data changed. Bot cannot start!
+login.errorNoti=⚠️ Error fetching message
+login.refreshFbstateSuccess=✅ Refreshed %1 file
+login.refreshFbstateError=❌ Failed to refresh %1 file
+login.youAreBanned=🚫 You are banned from Goat-Bot project
+login.runBot=🤖 Bot started and listening...
+login.notLoggedIn=❌ Login failed. Check Facebook credentials.
+login.callBackError=⚠️ MQTT Callback Error!
+login.userBanned=🚫 You are banned from using this bot!
+login.checkGbanError=⚠️ GBAN check failed. Try: `node update`
+login.gbanMessage=🚫 Banned on %1 📝 Reason: %2 ⏰ Time: %3
+login.gbanMessageToDate=🚫 Banned on %1 📝 Reason: %2 ⏰ Time: %3 📅 Until: %4
+login.gbanAdminMessage=🔒 %1 was banned on %2 📄 Reason: %3
+login.openServerUptimeSuccess=🚀 Uptime server running: %1
+login.openServerUptimeError=❌ Uptime server error!
+login.restartListenMessage=🔁 ListenMQTT auto-restart set for every %1
+login.stopRestartListenMessage=🛑 ListenMQTT auto-restart disabled
+login.restartListenMessageError=❌ ListenMQTT restart error!
+login.restartListenMessage2=✅ ListenMQTT restarted
+login.refreshCookieAfter=♻️ Refreshing cookie after %1
+login.listenMqttClose=🛑 ListenMQTT closed
+login.listenMqttCloseByUser=👤 Closed ListenMQTT manually
+login.retryCheckLiveCookie=🔁 Retrying cookie check... (%1)
+login.startBotSuccess=✅ BaYjid Bot is live!
+
+version.tooOldVersion=⚠️ Outdated Goat-Bot version. Update with: %1
+
+custom.refreshedFb_dtsg=✅ fb_dtsg & jazoest refreshed
+custom.refreshedFb_dtsgError=❌ fb_dtsg & jazoest refresh failed
+
+loadData.loadThreadDataSuccess=📥 Loaded %1 group data!
+loadData.loadUserDataSuccess=📥 Loaded %1 user data!
+loadData.refreshingThreadData=🔄 Updating group data...
+loadData.refreshThreadDataSuccess=✅ Updated %1 group
+loadData.refreshThreadDataError=❌ Group data update failed
+
+loadScripts.loadScriptsError=❌ Failed to load %1 files
+loadScripts.loadScriptsNotMatchOrigin=⚠️ Files %1 don't match official source
+loadScripts.NOT_FOUND=❌ Original file not found:
+loadScripts.NOT_MATCH=❌ File mismatch with original:
+
+socketIO.connected=🔌 Socket.IO connected!
+socketIO.error=❌ Socket.IO connection error
+
+handlerCheckData.cantCreateThread=❌ DB write error for group (ID: %1)
+handlerCheckData.cantCreateUser=❌ DB write error for user (ID: %1)
+
+handlerEvents.userBanned=🚫 You’re banned 📝 Reason: %1 ⏰ Time: %2 🆔 ID: %3
+handlerEvents.threadBanned=🚫 Group banned 📝 Reason: %1 ⏰ Time: %2 🆔 Thread ID: %3
+handlerEvents.onlyAdminBox=👮 Only group admins can use this bot
+handlerEvents.onlyAdminBot=👮 Only bot admins allowed
+handlerEvents.commandNotFound=⚠️ Command not found.
+handlerEvents.commandNotFound2=⚠️ Unknown command Does not exist.
+handlerEvents.commandSyntaxError=❌ Syntax error! Use: %1help %2
+handlerEvents.onlyAdmin=🚫 Admin-only command: "%1"
+handlerEvents.onlyAdminToUseOnReply=🚫 Only admins can reply to: "%1"
+handlerEvents.onlyAdminToUseOnReaction=🚫 Only admins can react to: "%1"
+handlerEvents.onlyAdminBot2=🚫 Bot admin-only command: "%1"
+handlerEvents.onlyAdminBot2ToUseOnReply=🚫 Bot admin-only reply to: "%1"
+handlerEvents.onlyAdminBot2ToUseOnReaction=🚫 Bot admin-only reaction to: "%1"
+handlerEvents.waitingForCommand=⏱ Wait %1s before reusing this command
+handlerEvents.errorOccurred=❌ [ %1 ] Command error: "%2"\n%3
+handlerEvents.errorOccurred2=❌ [ %1 ] onChat error: "%2"\n%3
+handlerEvents.errorOccurred3=❌ [ %1 ] onReply error: "%2"\n%3
+handlerEvents.errorOccurred4=❌ [ %1 ] onReaction error: "%2"\n%3
+handlerEvents.errorOccurred5=❌ [ %1 ] onEvent error: "%2"\n%3
+handlerEvents.errorOccurred6=❌ [ %1 ] onEvent error: "%2"\n%3
+handlerEvents.errorOccurred7=❌ [ %1 ] onAnyEvent error: "%2"\n%3
+handlerEvents.cannotFindCommandName=❗ Reply command name not found!
+handlerEvents.cannotFindCommand=❗ Cannot find: "%1" to execute!
+
+autoUptime.autoUptimeTurnedOn=🟢 AutoUptime enabled!
+
+indexController.connectingMongoDB=🌐 Connecting to MongoDB...
+indexController.connectMongoDBSuccess=✅ MongoDB connected!
+indexController.connectMongoDBError=❌ MongoDB error:
+indexController.connectingMySQL=📁 Connecting to SQLite...
+indexController.connectMySQLSuccess=✅ SQLite connected!
+indexController.connectMySQLError=❌ SQLite error:
+
+updater.updateTooFast=🕔 Please wait 5 mins between updates. Remaining: %1m %2s
+updater.latestVersion=✅ You’re on the latest version
+updater.cantFindVersion=❌ Undefined version (%1), check package.json
+updater.newVersions=⬇️ Found %1 new version(s), updating...
+updater.updateSuccess=✅ Update completed%1
+updater.configChanged=⚠️ Config changed: %1 — Check config.json
+updater.installingPackages=📦 Installing packages...
+updater.installSuccess=✅ Packages installed. Restart to apply
+updater.backupSuccess=📁 Backup saved to: %1
+updater.restartToApply=🔁 Restart bot to complete update
+updater.skipFile=⚠️ Skipped: %1 (Reason: %2)
+
+verifyfbid.sendCode=🔐 Your code: %1 ⏳ Valid for: %2 mins
+
+utils.errorOccurred=❌ ERROR:\n\n%1
+
+command.restartedBot=✅ Bot restarted!
+
+app.googleApiRefreshTokenExpired=🔐 Google token expired. 🔗 Refresh: https://developers.google.com/oauthplayground/
+app.tooManyRequests=🚫 Too many requests. Try again soon.
+app.notPermissionChangeFbstate=🔒 No permission to change fbstate
+app.notFoundFbstate=⚠️ Missing fbstate input!
+app.changedFbstateSuccess=✅ fbstate updated!
+app.serverError=❌ Server error. Try again.
